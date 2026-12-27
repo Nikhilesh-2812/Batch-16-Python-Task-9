@@ -1,0 +1,1461 @@
+[
+  {
+    "kind": "youtube#commentThreadListResponse",
+    "pageInfo": {
+      "totalResults": 30,
+      "resultsPerPage": 30
+    },
+    "items": [
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0000AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0000AAA",
+            "snippet": {
+              "textDisplay": "Loved the part at 3:45 <a href=\"https://youtu.be/x?t=225\">3:45</a> where you explain joins",
+              "textOriginal": "Loved the part at 3:45 <a href=\"https://youtu.be/x?t=225\">3:45</a> where you explain joins",
+              "publishedAt": "14 October 2023",
+              "authorDisplayName": "<i>Maria</i>  Lopez"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0001AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0001AAA",
+            "snippet": {
+              "textDisplay": "Emoji comment 👍🔥 works well for me today",
+              "textOriginal": "Emoji comment 👍🔥 works well for me today",
+              "publishedAt": "2023-10-14T09:15:30Z",
+              "authorDisplayName": ""
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0002AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0002AAA",
+            "snippet": {
+              "textDisplay": "Would love more content on window functions and CTEs please",
+              "textOriginal": "Would love more content on window functions and CTEs please",
+              "publishedAt": "2023-11-02T18:45:00Z",
+              "authorDisplayName": ""
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0003AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0003AAA",
+            "snippet": {
+              "textDisplay": "Control\u0007chars\u0000 and zero​width should vanish from this text",
+              "textOriginal": "Control\u0007chars\u0000 and zero​width should vanish from this text",
+              "publishedAt": "2023-10-14T09:15:30Z"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0004AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0004AAA",
+            "snippet": {
+              "textDisplay": "Tabs\tand\nnewlines\r\nshould collapse into single spaces here",
+              "textOriginal": "Tabs\tand\nnewlines\r\nshould collapse into single spaces here",
+              "publishedAt": "March 5, 2024",
+              "authorDisplayName": "<i>Maria</i>  Lopez"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0005AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0005AAA",
+            "snippet": {
+              "textDisplay": "This video was <b>great</b>, I really love the clear explanation!",
+              "textOriginal": "This video was <b>great</b>, I really love the clear explanation!",
+              "publishedAt": "2023-11-02T18:45:00Z",
+              "authorDisplayName": "<i>Maria</i>  Lopez"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0006AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0006AAA",
+            "snippet": {
+              "textDisplay": "Would love more content on window functions and CTEs please",
+              "textOriginal": "Would love more content on window functions and CTEs please",
+              "publishedAt": "2023-11-02T18:45:00Z"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0007AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0007AAA",
+            "snippet": {
+              "textDisplay": "",
+              "textOriginal": "",
+              "publishedAt": "14 October 2023",
+              "authorDisplayName": "John   Smith"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0008AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0008AAA",
+            "snippet": {
+              "textDisplay": "<b>wow</b>",
+              "textOriginal": "<b>wow</b>",
+              "publishedAt": "March 5, 2024",
+              "authorDisplayName": "Ravi_Dev"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0009AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0009AAA",
+            "snippet": {
+              "textDisplay": "nice",
+              "textOriginal": "nice",
+              "publishedAt": "March 5, 2024",
+              "authorDisplayName": "  "
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0010AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0010AAA",
+            "snippet": {
+              "textDisplay": "This video was <b>great</b>, I really love the clear explanation!",
+              "textOriginal": "This video was <b>great</b>, I really love the clear explanation!",
+              "publishedAt": "2024-03-05T12:30:00.123Z",
+              "authorDisplayName": "Asha K"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0011AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0011AAA",
+            "snippet": {
+              "textDisplay": "",
+              "textOriginal": "",
+              "publishedAt": "March 5, 2024",
+              "authorDisplayName": "Priya"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0012AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0012AAA",
+            "snippet": {
+              "textDisplay": "Audio quality is bad in the middle section of the video",
+              "textOriginal": "Audio quality is bad in the middle section of the video",
+              "publishedAt": "March 5, 2024",
+              "authorDisplayName": "Ravi_Dev"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0013AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0013AAA",
+            "snippet": {
+              "textDisplay": "",
+              "textOriginal": "",
+              "publishedAt": "2023-11-02T18:45:00Z",
+              "authorDisplayName": "John   Smith"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0014AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0014AAA",
+            "snippet": {
+              "textDisplay": "<br>",
+              "textOriginal": "<br>",
+              "publishedAt": "3 Nov 2023",
+              "authorDisplayName": "Asha K"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0015AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0015AAA",
+            "snippet": {
+              "textDisplay": "<br>",
+              "textOriginal": "<br>",
+              "publishedAt": "",
+              "authorDisplayName": "Asha K"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0016AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0016AAA",
+            "snippet": {
+              "textDisplay": "Control\u0007chars\u0000 and zero​width should vanish from this text",
+              "textOriginal": "Control\u0007chars\u0000 and zero​width should vanish from this text",
+              "publishedAt": "not a date",
+              "authorDisplayName": "John   Smith"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0017AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0017AAA",
+            "snippet": {
+              "textDisplay": "Is there a refund policy for the paid course you mentioned?",
+              "textOriginal": "Is there a refund policy for the paid course you mentioned?",
+              "publishedAt": "2024-03-05T12:30:00.123Z",
+              "authorDisplayName": "Ravi_Dev"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0018AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0018AAA",
+            "snippet": {
+              "textDisplay": "nice",
+              "textOriginal": "nice",
+              "publishedAt": "2024-01-20T00:00:01Z",
+              "authorDisplayName": "Asha K"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0019AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0019AAA",
+            "snippet": {
+              "textDisplay": "Caf&eacute; style &amp; quotes &quot;inside&quot; the comment &lt;not a tag&gt; text",
+              "textOriginal": "Caf&eacute; style &amp; quotes &quot;inside&quot; the comment &lt;not a tag&gt; text",
+              "publishedAt": "2024-01-20T00:00:01Z",
+              "authorDisplayName": "  "
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0020AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0020AAA",
+            "snippet": {
+              "textDisplay": "ok ok",
+              "textOriginal": "ok ok",
+              "publishedAt": "2023-10-14T09:15:30Z",
+              "authorDisplayName": "Ravi_Dev"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0021AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0021AAA",
+            "snippet": {
+              "textDisplay": "<p></p>",
+              "textOriginal": "<p></p>",
+              "publishedAt": "2024-03-05T12:30:00.123Z",
+              "authorDisplayName": "<i>Maria</i>  Lopez"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0022AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0022AAA",
+            "snippet": {
+              "textDisplay": "Good.",
+              "textOriginal": "Good.",
+              "publishedAt": "3 Nov 2023",
+              "authorDisplayName": "Ravi_Dev"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0023AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0023AAA",
+            "snippet": {
+              "textDisplay": "",
+              "textOriginal": "",
+              "publishedAt": "3 Nov 2023",
+              "authorDisplayName": "Priya"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0024AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0024AAA",
+            "snippet": {
+              "textDisplay": "Audio quality is bad in the middle section of the video",
+              "textOriginal": "Audio quality is bad in the middle section of the video",
+              "publishedAt": "2023-10-14T09:15:30Z"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0025AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0025AAA",
+            "snippet": {
+              "textDisplay": "   ",
+              "textOriginal": "   ",
+              "publishedAt": "2023-10-14T09:15:30Z"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0026AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0026AAA",
+            "snippet": {
+              "textDisplay": "Audio quality is bad in the middle section of the video",
+              "textOriginal": "Audio quality is bad in the middle section of the video",
+              "publishedAt": "not a date",
+              "authorDisplayName": "  "
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0027AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0027AAA",
+            "snippet": {
+              "textDisplay": "Very helpful tutorial, thanks for sharing it with everyone",
+              "textOriginal": "Very helpful tutorial, thanks for sharing it with everyone",
+              "publishedAt": "14 October 2023",
+              "authorDisplayName": "  "
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0028AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0028AAA",
+            "snippet": {
+              "textDisplay": "Second video in the series please, this was neutral and fine",
+              "textOriginal": "Second video in the series please, this was neutral and fine",
+              "publishedAt": "2023-10-14T09:15:30Z",
+              "authorDisplayName": "Asha K"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0029AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0029AAA",
+            "snippet": {
+              "textDisplay": "Caf&eacute; style &amp; quotes &quot;inside&quot; the comment &lt;not a tag&gt; text",
+              "textOriginal": "Caf&eacute; style &amp; quotes &quot;inside&quot; the comment &lt;not a tag&gt; text",
+              "publishedAt": "March 5, 2024",
+              "authorDisplayName": "Priya"
+            }
+          }
+        }
+      }
+    ],
+    "nextPageToken": "TOKEN_PAGE_2"
+  },
+  {
+    "kind": "youtube#commentThreadListResponse",
+    "pageInfo": {
+      "totalResults": 30,
+      "resultsPerPage": 30
+    },
+    "items": [
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0030AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0030AAA",
+            "snippet": {
+              "textDisplay": "Second video in the series please, this was neutral and fine",
+              "textOriginal": "Second video in the series please, this was neutral and fine",
+              "publishedAt": "2024-03-05T12:30:00.123Z",
+              "authorDisplayName": "Ravi_Dev"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0031AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0031AAA",
+            "snippet": {
+              "textDisplay": "Audio quality is bad in the middle section of the video",
+              "textOriginal": "Audio quality is bad in the middle section of the video",
+              "publishedAt": "2023-11-02T18:45:00Z"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0032AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0032AAA",
+            "snippet": {
+              "textDisplay": "Nothing special but a decent walkthrough of the whole topic",
+              "textOriginal": "Nothing special but a decent walkthrough of the whole topic",
+              "publishedAt": "",
+              "authorDisplayName": ""
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0033AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0033AAA",
+            "snippet": {
+              "textDisplay": "Please check https://spam.example.com/win for free stuff today",
+              "textOriginal": "Please check https://spam.example.com/win for free stuff today",
+              "publishedAt": "2024-01-20T00:00:01Z",
+              "authorDisplayName": "  "
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0034AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0034AAA",
+            "snippet": {
+              "textDisplay": "Second video in the series please, this was neutral and fine",
+              "textOriginal": "Second video in the series please, this was neutral and fine",
+              "publishedAt": "2024-01-20T00:00:01Z",
+              "authorDisplayName": "  "
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0035AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0035AAA",
+            "snippet": {
+              "textDisplay": "",
+              "textOriginal": "",
+              "publishedAt": "2024-01-20T00:00:01Z",
+              "authorDisplayName": "Asha K"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0036AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0036AAA",
+            "snippet": {
+              "textDisplay": "Tabs\tand\nnewlines\r\nshould collapse into single spaces here",
+              "textOriginal": "Tabs\tand\nnewlines\r\nshould collapse into single spaces here",
+              "publishedAt": "2024-03-05T12:30:00.123Z"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0037AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0037AAA",
+            "snippet": {
+              "textDisplay": "This video was <b>great</b>, I really love the clear explanation!",
+              "textOriginal": "This video was <b>great</b>, I really love the clear explanation!",
+              "publishedAt": "3 Nov 2023",
+              "authorDisplayName": "  "
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0038AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0038AAA",
+            "snippet": {
+              "textDisplay": "Caf&eacute; style &amp; quotes &quot;inside&quot; the comment &lt;not a tag&gt; text",
+              "textOriginal": "Caf&eacute; style &amp; quotes &quot;inside&quot; the comment &lt;not a tag&gt; text",
+              "publishedAt": "14 October 2023",
+              "authorDisplayName": "<i>Maria</i>  Lopez"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0039AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0039AAA",
+            "snippet": {
+              "textDisplay": "\t\n",
+              "textOriginal": "\t\n",
+              "publishedAt": "",
+              "authorDisplayName": "  "
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0010AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0010AAA",
+            "snippet": {
+              "textDisplay": "Good.",
+              "textOriginal": "Good.",
+              "publishedAt": "March 5, 2024",
+              "authorDisplayName": "Priya"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0041AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0041AAA",
+            "snippet": {
+              "textDisplay": "Caf&eacute; style &amp; quotes &quot;inside&quot; the comment &lt;not a tag&gt; text",
+              "textOriginal": "Caf&eacute; style &amp; quotes &quot;inside&quot; the comment &lt;not a tag&gt; text",
+              "publishedAt": "March 5, 2024",
+              "authorDisplayName": "<i>Maria</i>  Lopez"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0042AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0042AAA",
+            "snippet": {
+              "textDisplay": "👍👍",
+              "textOriginal": "👍👍",
+              "publishedAt": "not a date",
+              "authorDisplayName": ""
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0043AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0043AAA",
+            "snippet": {
+              "textDisplay": "This video was <b>great</b>, I really love the clear explanation!",
+              "textOriginal": "This video was <b>great</b>, I really love the clear explanation!",
+              "publishedAt": "14 October 2023",
+              "authorDisplayName": "<i>Maria</i>  Lopez"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0044AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0044AAA",
+            "snippet": {
+              "textDisplay": "Emoji comment 👍🔥 works well for me today",
+              "textOriginal": "Emoji comment 👍🔥 works well for me today",
+              "publishedAt": "2023-11-02T18:45:00Z",
+              "authorDisplayName": "<i>Maria</i>  Lopez"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0045AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0045AAA",
+            "snippet": {
+              "textDisplay": "<br>",
+              "textOriginal": "<br>",
+              "publishedAt": "2023-10-14T09:15:30Z",
+              "authorDisplayName": "John   Smith"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0046AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0046AAA",
+            "snippet": {
+              "textDisplay": "Tabs\tand\nnewlines\r\nshould collapse into single spaces here",
+              "textOriginal": "Tabs\tand\nnewlines\r\nshould collapse into single spaces here",
+              "publishedAt": ""
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0047AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0047AAA",
+            "snippet": {
+              "textDisplay": "Caf&eacute; style &amp; quotes &quot;inside&quot; the comment &lt;not a tag&gt; text",
+              "textOriginal": "Caf&eacute; style &amp; quotes &quot;inside&quot; the comment &lt;not a tag&gt; text",
+              "publishedAt": "not a date",
+              "authorDisplayName": "  "
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0048AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0048AAA",
+            "snippet": {
+              "textDisplay": "Emoji comment 👍🔥 works well for me today",
+              "textOriginal": "Emoji comment 👍🔥 works well for me today",
+              "publishedAt": "2023-10-14T09:15:30Z"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0049AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0049AAA",
+            "snippet": {
+              "textDisplay": "Caf&eacute; style &amp; quotes &quot;inside&quot; the comment &lt;not a tag&gt; text",
+              "textOriginal": "Caf&eacute; style &amp; quotes &quot;inside&quot; the comment &lt;not a tag&gt; text",
+              "publishedAt": "",
+              "authorDisplayName": "Ravi_Dev"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0050AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0050AAA",
+            "snippet": {
+              "textDisplay": "https://only.link/here",
+              "textOriginal": "https://only.link/here",
+              "publishedAt": "",
+              "authorDisplayName": "  "
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0051AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0051AAA",
+            "snippet": {
+              "textDisplay": "Audio quality is bad in the middle section of the video",
+              "textOriginal": "Audio quality is bad in the middle section of the video",
+              "publishedAt": "2024-01-20T00:00:01Z",
+              "authorDisplayName": "Ravi_Dev"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0003AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0003AAA",
+            "snippet": {
+              "textDisplay": "Tabs\tand\nnewlines\r\nshould collapse into single spaces here",
+              "textOriginal": "Tabs\tand\nnewlines\r\nshould collapse into single spaces here",
+              "publishedAt": "not a date",
+              "authorDisplayName": "Asha K"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0053AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0053AAA",
+            "snippet": {
+              "textDisplay": "Emoji comment 👍🔥 works well for me today",
+              "textOriginal": "Emoji comment 👍🔥 works well for me today",
+              "publishedAt": "2023-10-14T09:15:30Z",
+              "authorDisplayName": "Asha K"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0054AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0054AAA",
+            "snippet": {
+              "textDisplay": "Would love more content on window functions and CTEs please",
+              "textOriginal": "Would love more content on window functions and CTEs please",
+              "publishedAt": "not a date",
+              "authorDisplayName": "John   Smith"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0055AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0055AAA",
+            "snippet": {
+              "textDisplay": "Watching from India, www.mysite.in is my blog if you want to visit",
+              "textOriginal": "Watching from India, www.mysite.in is my blog if you want to visit",
+              "publishedAt": "not a date",
+              "authorDisplayName": "John   Smith"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0056AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0056AAA",
+            "snippet": {
+              "textDisplay": "Control\u0007chars\u0000 and zero​width should vanish from this text",
+              "textOriginal": "Control\u0007chars\u0000 and zero​width should vanish from this text",
+              "publishedAt": "2023-11-02T18:45:00Z",
+              "authorDisplayName": "Asha K"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0057AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0057AAA",
+            "snippet": {
+              "textDisplay": "first!",
+              "textOriginal": "first!",
+              "publishedAt": "2023-11-02T18:45:00Z",
+              "authorDisplayName": "Ravi_Dev"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0058AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0058AAA",
+            "snippet": {
+              "textDisplay": "Control\u0007chars\u0000 and zero​width should vanish from this text",
+              "textOriginal": "Control\u0007chars\u0000 and zero​width should vanish from this text",
+              "publishedAt": "2024-01-20T00:00:01Z",
+              "authorDisplayName": "Ravi_Dev"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0059AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0059AAA",
+            "snippet": {
+              "textDisplay": "Loved the part at 3:45 <a href=\"https://youtu.be/x?t=225\">3:45</a> where you explain joins",
+              "textOriginal": "Loved the part at 3:45 <a href=\"https://youtu.be/x?t=225\">3:45</a> where you explain joins",
+              "publishedAt": "not a date",
+              "authorDisplayName": "Priya"
+            }
+          }
+        }
+      }
+    ],
+    "nextPageToken": "TOKEN_PAGE_3"
+  },
+  {
+    "kind": "youtube#commentThreadListResponse",
+    "pageInfo": {
+      "totalResults": 30,
+      "resultsPerPage": 30
+    },
+    "items": [
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0010AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0010AAA",
+            "snippet": {
+              "textDisplay": "Second video in the series please, this was neutral and fine",
+              "textOriginal": "Second video in the series please, this was neutral and fine",
+              "publishedAt": "2023-11-02T18:45:00Z",
+              "authorDisplayName": ""
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0061AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0061AAA",
+            "snippet": {
+              "textDisplay": "Loved the part at 3:45 <a href=\"https://youtu.be/x?t=225\">3:45</a> where you explain joins",
+              "textOriginal": "Loved the part at 3:45 <a href=\"https://youtu.be/x?t=225\">3:45</a> where you explain joins",
+              "publishedAt": "2023-10-14T09:15:30Z",
+              "authorDisplayName": "Priya"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0062AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0062AAA",
+            "snippet": {
+              "textDisplay": "https://only.link/here",
+              "textOriginal": "https://only.link/here",
+              "publishedAt": "2024-01-20T00:00:01Z"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0063AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0063AAA",
+            "snippet": {
+              "textDisplay": "<br>",
+              "textOriginal": "<br>",
+              "publishedAt": "2023-11-02T18:45:00Z",
+              "authorDisplayName": ""
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0064AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0064AAA",
+            "snippet": {
+              "textDisplay": "first!",
+              "textOriginal": "first!",
+              "publishedAt": "2024-01-20T00:00:01Z",
+              "authorDisplayName": "John   Smith"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0065AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0065AAA",
+            "snippet": {
+              "textDisplay": "",
+              "textOriginal": "",
+              "publishedAt": "2023-11-02T18:45:00Z",
+              "authorDisplayName": "Asha K"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0066AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0066AAA",
+            "snippet": {
+              "textDisplay": "Emoji comment 👍🔥 works well for me today",
+              "textOriginal": "Emoji comment 👍🔥 works well for me today",
+              "publishedAt": "2023-11-02T18:45:00Z",
+              "authorDisplayName": ""
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0067AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0067AAA",
+            "snippet": {
+              "textDisplay": "This video was <b>great</b>, I really love the clear explanation!",
+              "textOriginal": "This video was <b>great</b>, I really love the clear explanation!",
+              "publishedAt": "not a date",
+              "authorDisplayName": "John   Smith"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0068AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0068AAA",
+            "snippet": {
+              "textDisplay": "Emoji comment 👍🔥 works well for me today",
+              "textOriginal": "Emoji comment 👍🔥 works well for me today",
+              "publishedAt": "2023-11-02T18:45:00Z",
+              "authorDisplayName": "John   Smith"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0069AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0069AAA",
+            "snippet": {
+              "textDisplay": "Second video in the series please, this was neutral and fine",
+              "textOriginal": "Second video in the series please, this was neutral and fine",
+              "publishedAt": "",
+              "authorDisplayName": "John   Smith"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0070AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0070AAA",
+            "snippet": {
+              "textDisplay": "Please check https://spam.example.com/win for free stuff today",
+              "textOriginal": "Please check https://spam.example.com/win for free stuff today",
+              "publishedAt": "2023-10-14T09:15:30Z",
+              "authorDisplayName": "Ravi_Dev"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0071AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0071AAA",
+            "snippet": {
+              "textDisplay": "Is there a refund policy for the paid course you mentioned?",
+              "textOriginal": "Is there a refund policy for the paid course you mentioned?",
+              "publishedAt": "2023-10-14T09:15:30Z",
+              "authorDisplayName": "  "
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0072AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0072AAA",
+            "snippet": {
+              "textDisplay": "Loved the part at 3:45 <a href=\"https://youtu.be/x?t=225\">3:45</a> where you explain joins",
+              "textOriginal": "Loved the part at 3:45 <a href=\"https://youtu.be/x?t=225\">3:45</a> where you explain joins",
+              "publishedAt": "2024-03-05T12:30:00.123Z",
+              "authorDisplayName": "Asha K"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0073AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0073AAA",
+            "snippet": {
+              "textDisplay": "nice",
+              "textOriginal": "nice",
+              "publishedAt": "14 October 2023",
+              "authorDisplayName": "Asha K"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0074AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0074AAA",
+            "snippet": {
+              "textDisplay": "   ",
+              "textOriginal": "   ",
+              "publishedAt": "March 5, 2024",
+              "authorDisplayName": "Asha K"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0075AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0075AAA",
+            "snippet": {
+              "textDisplay": "   ",
+              "textOriginal": "   ",
+              "publishedAt": "2023-11-02T18:45:00Z",
+              "authorDisplayName": "Asha K"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0076AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0076AAA",
+            "snippet": {
+              "textDisplay": "Audio quality is bad in the middle section of the video",
+              "textOriginal": "Audio quality is bad in the middle section of the video",
+              "publishedAt": "March 5, 2024",
+              "authorDisplayName": ""
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0077AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0077AAA",
+            "snippet": {
+              "textDisplay": "Loved the part at 3:45 <a href=\"https://youtu.be/x?t=225\">3:45</a> where you explain joins",
+              "textOriginal": "Loved the part at 3:45 <a href=\"https://youtu.be/x?t=225\">3:45</a> where you explain joins",
+              "publishedAt": "March 5, 2024"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0078AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0078AAA",
+            "snippet": {
+              "textDisplay": "Please check https://spam.example.com/win for free stuff today",
+              "textOriginal": "Please check https://spam.example.com/win for free stuff today",
+              "publishedAt": "14 October 2023",
+              "authorDisplayName": "Priya"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0079AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0079AAA",
+            "snippet": {
+              "textDisplay": "Would love more content on window functions and CTEs please",
+              "textOriginal": "Would love more content on window functions and CTEs please",
+              "publishedAt": "not a date",
+              "authorDisplayName": "Priya"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0080AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0080AAA",
+            "snippet": {
+              "textDisplay": "Loved the part at 3:45 <a href=\"https://youtu.be/x?t=225\">3:45</a> where you explain joins",
+              "textOriginal": "Loved the part at 3:45 <a href=\"https://youtu.be/x?t=225\">3:45</a> where you explain joins",
+              "publishedAt": "March 5, 2024",
+              "authorDisplayName": "Asha K"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0081AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0081AAA",
+            "snippet": {
+              "textDisplay": "I hit an error when running the second example on my laptop",
+              "textOriginal": "I hit an error when running the second example on my laptop",
+              "publishedAt": "3 Nov 2023",
+              "authorDisplayName": "Asha K"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0082AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0082AAA",
+            "snippet": {
+              "textDisplay": "Watching from India, www.mysite.in is my blog if you want to visit",
+              "textOriginal": "Watching from India, www.mysite.in is my blog if you want to visit",
+              "publishedAt": "3 Nov 2023",
+              "authorDisplayName": "<i>Maria</i>  Lopez"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0083AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0083AAA",
+            "snippet": {
+              "textDisplay": "",
+              "textOriginal": "",
+              "publishedAt": "3 Nov 2023",
+              "authorDisplayName": "Priya"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0084AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0084AAA",
+            "snippet": {
+              "textDisplay": "https://only.link/here",
+              "textOriginal": "https://only.link/here",
+              "publishedAt": "March 5, 2024",
+              "authorDisplayName": "John   Smith"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0085AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0085AAA",
+            "snippet": {
+              "textDisplay": "lol",
+              "textOriginal": "lol",
+              "publishedAt": "3 Nov 2023",
+              "authorDisplayName": "Ravi_Dev"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0086AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0086AAA",
+            "snippet": {
+              "textDisplay": "Caf&eacute; style &amp; quotes &quot;inside&quot; the comment &lt;not a tag&gt; text",
+              "textOriginal": "Caf&eacute; style &amp; quotes &quot;inside&quot; the comment &lt;not a tag&gt; text",
+              "publishedAt": "March 5, 2024",
+              "authorDisplayName": "Priya"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0087AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0087AAA",
+            "snippet": {
+              "textDisplay": "Watching from India, www.mysite.in is my blog if you want to visit",
+              "textOriginal": "Watching from India, www.mysite.in is my blog if you want to visit",
+              "publishedAt": "3 Nov 2023",
+              "authorDisplayName": "Ravi_Dev"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0088AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0088AAA",
+            "snippet": {
+              "textDisplay": "This video was <b>great</b>, I really love the clear explanation!",
+              "textOriginal": "This video was <b>great</b>, I really love the clear explanation!",
+              "publishedAt": "14 October 2023",
+              "authorDisplayName": "John   Smith"
+            }
+          }
+        }
+      },
+      {
+        "kind": "youtube#commentThread",
+        "id": "Ugx0089AAA",
+        "snippet": {
+          "videoId": "SAMPLE_VIDEO",
+          "topLevelComment": {
+            "id": "Ugx0089AAA",
+            "snippet": {
+              "textDisplay": "This video was <b>great</b>, I really love the clear explanation!",
+              "textOriginal": "This video was <b>great</b>, I really love the clear explanation!",
+              "publishedAt": "3 Nov 2023",
+              "authorDisplayName": "Asha K"
+            }
+          }
+        }
+      }
+    ]
+  }
+]
